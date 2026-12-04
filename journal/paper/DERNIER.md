@@ -1,17 +1,17 @@
-# Journal du 03/12/2026 — mode SIMULATION
+# Journal du 04/12/2026 — mode SIMULATION
 
 ## En bref
 
 - **1 achat(s) pour 10,00 €**
-- Budget de la semaine : 35,00 € dépensés sur 50,00 € ; réserve disponible : **106,59 €**
+- Budget de la semaine : 45,00 € dépensés sur 50,00 € ; réserve disponible : **96,59 €**
 - Provision en attente : ETF 0,00 €, actions 0,00 €, crypto 0,00 €
-- Portefeuille : **238,07 €** (coût 235,00 €, +1,3%)
+- Portefeuille : **247,01 €** (coût 245,00 €, +0,8%)
 
-> Ton compte Bitpanda hors bot vaut 3 373,60 € (ETF 4%, actions 72%, crypto 24%) : le bot en tient compte pour répartir ses achats, sans jamais le vendre.
+> Ton compte Bitpanda hors bot vaut 3 241,73 € (ETF 4%, actions 74%, crypto 23%) : le bot en tient compte pour répartir ses achats, sans jamais le vendre.
 
 ## Climat de marché
 
-VIX (peur sur les actions US) : **18,8**
+VIX (peur sur les actions US) : **21,7**
 
 Fear & Greed crypto : indisponible
 
@@ -24,61 +24,62 @@ Fear & Greed crypto : indisponible
 
 | Sens | Actif | Montant | Quantité | Prix | Frais | Raison | Statut |
 |---|---|---:|---:|---:|---:|---|---|
-| Achat | iShares Core S&P 500 | 10,00 € | 0.013452 | 739,66 € | 0,05 € | momentum +4,1%, tendance haussière | ✅ |
+| Achat | iShares MSCI World Small Cap | 10,00 € | 1.063375 | 9,36 € | 0,05 € | momentum +3,9%, tendance haussière | ✅ |
 
 ## Remarques
 
-- Actions à 67% du portefeuille (plafond) : achats suspendus ; ETF à 10% (cible 70%) : rattrapage progressif
+- Actions à 69% du portefeuille (plafond) : achats suspendus ; ETF à 10% (cible 70%) : rattrapage progressif
 
 ## Portefeuille
 
 | Actif | Quantité | Prix | Valeur | Coût moyen | +/- |
 |---|---:|---:|---:|---:|---:|
-| Amundi Core Stoxx Europe 600 | 0.468709 | 324,95 € | 152,31 € | 321,05 € | +1,2% |
-| iShares Core S&P 500 | 0.115949 | 739,66 € | 85,76 € | 728,94 € | +1,5% |
-| **Total** | | | **238,07 €** | | |
+| Amundi Core Stoxx Europe 600 | 0.468709 | 325,10 € | 152,38 € | 321,05 € | +1,3% |
+| iShares Core S&P 500 | 0.115949 | 730,32 € | 84,68 € | 728,94 € | +0,2% |
+| iShares MSCI World Small Cap | 1.063375 | 9,36 € | 9,95 € | 9,40 € | -0,5% |
+| **Total** | | | **247,01 €** | | |
 
 ## Signaux du jour
 
 | Poche | Actif | Prix | Tendance | RSI | Momentum (1-6 mois) | Recul 3 mois | Analystes |
 |---|---|---:|---|---:|---:|---:|---|
-| ETF | iShares Core S&P 500 | 739,66 € | ↗ haussière | 56 | +4,1% | -2,0% |  |
-| ETF | iShares Core MSCI World | 130,96 € | ↗ haussière | 57 | +3,9% | -1,0% |  |
-| ETF | iShares MSCI World Small Cap | 9,34 € | ↗ haussière | 61 | +3,4% | +0,0% |  |
-| ETF | Amundi Core Stoxx Europe 600 | 324,95 € | ↗ haussière | 58 | +2,8% | -1,0% |  |
-| ETF | iShares Nasdaq 100 | 1 469,80 € | ↗ haussière | 55 | +1,5% | -8,0% |  |
-| ETF | iShares Core MSCI EM IMI | 45,93 € | ↗ haussière | 56 | -1,1% | -8,4% |  |
-| ETF | iShares S&P 500 Information Technology | 42,50 € | ↗ haussière | 50 | -2,1% | -13,9% |  |
-| ETF | Xetra-Gold | 111,41 € | ↘ baissière | 51 | -5,2% | -8,8% |  |
-| Actions | Sanofi | 100,44 € | ↗ haussière | 79 | +28,1% | -0,4% | 1,9/5 · 21 analystes · objectif +8,1% |
-| Actions | Visa | 397,26 € | ↗ haussière | 67 | +24,1% | -0,4% | 1,5/5 · 38 analystes · objectif +5,8% |
-| Actions | Spotify | 579,04 € | ↗ haussière | 66 | +21,3% | -1,0% | 1,7/5 · 38 analystes · objectif +0,9% |
-| Actions | Eli Lilly | 1 274,26 € | ↗ haussière | 57 | +20,2% | -2,5% | 1,6/5 · 29 analystes · objectif +7,5% |
-| Actions | Palantir | 170,41 € | ↗ haussière | 61 | +18,8% | -8,9% | 1,7/5 · 31 analystes · objectif +21,0% |
-| Actions | L'Oréal | 457,20 € | ↗ haussière | 69 | +13,6% | +0,0% | 2,1/5 · 24 analystes · objectif -0,8% |
-| Actions | Apple | 318,71 € | ↗ haussière | 53 | +13,1% | -2,5% | 2,2/5 · 38 analystes · objectif +0,7% |
-| Actions | Thales | 258,70 € | → neutre | 75 | +12,5% | +0,0% |  |
-| Actions | Johnson & Johnson | 243,01 € | ↗ haussière | 48 | +9,7% | -5,6% | 2,0/5 · 22 analystes · objectif +6,4% |
-| Actions | Meta Platforms | 584,22 € | ↗ haussière | 54 | +8,2% | -14,5% | 1,4/5 · 58 analystes · objectif +33,6% |
-| Actions | Amazon | 239,54 € | ↗ haussière | 55 | +7,9% | -1,7% | 1,3/5 · 60 analystes · objectif +25,9% |
-| Actions | AMD | 453,75 € | ↗ haussière | 52 | +7,0% | -21,6% | 1,3/5 · 49 analystes · objectif +31,8% |
-| Actions | Ferrari | 367,80 € | ↗ haussière | 51 | +6,8% | -3,9% | 1,8/5 · 18 analystes · objectif +9,3% |
-| Actions | Airbus | 202,85 € | ↗ haussière | 56 | +6,5% | -3,7% | 1,8/5 · 24 analystes · objectif +14,4% |
-| Actions | Richemont | 197,05 € | ↗ haussière | 62 | +6,0% | +0,0% | 1,8/5 · 27 analystes · objectif +14,6% |
-| Actions | Novartis | 141,84 € | ↗ haussière | 54 | +4,4% | -3,3% | 2,8/5 · 22 analystes · objectif -0,8% |
-| Actions | SAP | 186,02 € | ↗ haussière | 36 | +4,3% | -13,8% | 1,6/5 · 27 analystes · objectif +31,1% |
-| Actions | Safran | 314,20 € | → neutre | 58 | +3,2% | -6,6% |  |
-| Actions | Microsoft | 432,07 € | ↗ haussière | 37 | +3,0% | -12,7% | 1,3/5 · 54 analystes · objectif +36,1% |
-| Actions | JPMorgan Chase | 297,29 € | ↗ haussière | 49 | +2,0% | -5,4% | 2,0/5 · 24 analystes · objectif +16,3% |
-| Actions | Novo Nordisk | 38,55 € | → neutre | 64 | +0,2% | -1,3% |  |
-| Actions | Broadcom | 317,74 € | ↘ baissière | 56 | -0,4% | -5,2% |  |
-| Actions | TSMC | 350,05 € | ↘ baissière | 52 | -4,6% | -18,9% |  |
-| Actions | Alphabet | 268,90 € | ↘ baissière | 52 | -5,8% | -15,2% |  |
-| Actions | Schneider Electric | 237,90 € | ↘ baissière | 52 | -8,1% | -21,5% |  |
-| Actions | LVMH | 398,80 € | ↘ baissière | 55 | -8,7% | -5,2% |  |
-| Actions | ASML | 1 263,80 € | ↘ baissière | 48 | -12,4% | -23,6% |  |
-| Actions | Hermès | 1 296,50 € | ↘ baissière | 50 | -12,8% | -10,1% |  |
-| Actions | NVIDIA | 139,41 € | ↘ baissière | 41 | -26,4% | -34,5% |  |
+| ETF | iShares MSCI World Small Cap | 9,36 € | ↗ haussière | 61 | +3,9% | +0,0% |  |
+| ETF | iShares Core S&P 500 | 730,32 € | ↗ haussière | 52 | +3,7% | -3,2% |  |
+| ETF | iShares Core MSCI World | 129,68 € | ↗ haussière | 53 | +3,6% | -1,9% |  |
+| ETF | Amundi Core Stoxx Europe 600 | 325,10 € | ↗ haussière | 58 | +2,8% | -1,0% |  |
+| ETF | iShares Nasdaq 100 | 1 433,60 € | ↗ haussière | 50 | +0,3% | -10,3% |  |
+| ETF | iShares Core MSCI EM IMI | 44,88 € | ↘ baissière | 51 | -2,5% | -10,5% |  |
+| ETF | iShares S&P 500 Information Technology | 40,93 € | ↘ baissière | 45 | -4,1% | -17,0% |  |
+| ETF | Xetra-Gold | 111,33 € | ↘ baissière | 51 | -5,5% | -8,9% |  |
+| Actions | Sanofi | 99,63 € | ↗ haussière | 76 | +27,3% | -1,2% | 1,8/5 · 21 analystes · objectif +9,0% |
+| Actions | Eli Lilly | 1 314,99 € | ↗ haussière | 64 | +24,2% | +0,0% | 1,6/5 · 29 analystes · objectif +4,1% |
+| Actions | Visa | 397,96 € | ↗ haussière | 67 | +23,1% | -0,2% | 1,5/5 · 38 analystes · objectif +5,9% |
+| Actions | Spotify | 582,22 € | ↗ haussière | 67 | +21,6% | -0,4% | 1,7/5 · 39 analystes · objectif +0,8% |
+| Actions | Palantir | 164,29 € | ↗ haussière | 56 | +19,2% | -12,1% | 1,7/5 · 31 analystes · objectif +25,4% |
+| Actions | L'Oréal | 463,90 € | ↗ haussière | 73 | +14,1% | +0,0% | 2,1/5 · 24 analystes · objectif -2,2% |
+| Actions | Apple | 319,38 € | ↗ haussière | 54 | +13,2% | -2,3% | 2,2/5 · 38 analystes · objectif +0,4% |
+| Actions | Thales | 260,30 € | → neutre | 76 | +12,9% | +0,0% |  |
+| Actions | Johnson & Johnson | 247,74 € | ↗ haussière | 53 | +10,3% | -3,7% | 2,0/5 · 22 analystes · objectif +4,3% |
+| Actions | SAP | 191,06 € | ↗ haussière | 44 | +10,1% | -11,4% | 1,6/5 · 27 analystes · objectif +27,5% |
+| Actions | Novartis | 144,49 € | ↗ haussière | 60 | +10,0% | -1,5% | 2,8/5 · 22 analystes · objectif -2,6% |
+| Actions | Ferrari | 375,40 € | ↗ haussière | 57 | +9,4% | -1,9% | 1,8/5 · 18 analystes · objectif +7,1% |
+| Actions | Meta Platforms | 577,77 € | ↗ haussière | 52 | +8,4% | -15,4% | 1,4/5 · 58 analystes · objectif +34,9% |
+| Actions | Airbus | 200,85 € | ↗ haussière | 54 | +5,2% | -4,7% | 1,8/5 · 24 analystes · objectif +15,5% |
+| Actions | Amazon | 235,02 € | ↗ haussière | 51 | +5,2% | -3,5% | 1,3/5 · 60 analystes · objectif +28,2% |
+| Actions | Richemont | 191,97 € | ↗ haussière | 54 | +2,8% | -2,8% | 1,8/5 · 27 analystes · objectif +17,6% |
+| Actions | Novo Nordisk | 38,30 € | → neutre | 62 | +2,1% | -0,9% |  |
+| Actions | Safran | 310,00 € | ↘ baissière | 55 | +0,7% | -7,8% |  |
+| Actions | AMD | 416,58 € | ↗ haussière | 47 | +0,2% | -28,0% | 1,3/5 · 49 analystes · objectif +43,4% |
+| Actions | JPMorgan Chase | 293,50 € | ↗ haussière | 46 | -0,3% | -6,6% | 2,0/5 · 24 analystes · objectif +17,4% |
+| Actions | Microsoft | 415,53 € | ↗ haussière | 31 | -1,0% | -16,0% | 1,3/5 · 54 analystes · objectif +41,4% |
+| Actions | Broadcom | 292,88 € | ↘ baissière | 48 | -5,1% | -12,6% |  |
+| Actions | TSMC | 330,96 € | ↘ baissière | 46 | -7,8% | -23,3% |  |
+| Actions | Alphabet | 263,53 € | ↘ baissière | 49 | -8,0% | -16,9% |  |
+| Actions | LVMH | 396,65 € | ↘ baissière | 53 | -9,4% | -3,9% |  |
+| Actions | Schneider Electric | 231,30 € | ↘ baissière | 47 | -11,3% | -23,7% |  |
+| Actions | Hermès | 1 301,00 € | ↘ baissière | 51 | -12,3% | -8,0% |  |
+| Actions | ASML | 1 235,00 € | ↘ baissière | 45 | -13,7% | -25,3% |  |
+| Actions | NVIDIA | 128,18 € | ↘ baissière | 36 | -30,2% | -39,8% |  |
 
 ---
 _Journal généré automatiquement. Ceci n'est pas un conseil en investissement._

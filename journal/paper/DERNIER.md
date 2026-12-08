@@ -1,17 +1,19 @@
-# Journal du 04/12/2026 — mode SIMULATION
+# Journal du 08/12/2026 — mode SIMULATION
 
 ## En bref
 
 - **1 achat(s) pour 10,00 €**
-- Budget de la semaine : 45,00 € dépensés sur 50,00 € ; réserve disponible : **96,59 €**
+- Budget de la semaine : 10,00 € dépensés sur 50,00 € ; réserve disponible : **136,59 €**
 - Provision en attente : ETF 0,00 €, actions 0,00 €, crypto 0,00 €
-- Portefeuille : **247,01 €** (coût 245,00 €, +0,8%)
+- Portefeuille : **256,96 €** (coût 255,00 €, +0,8%)
 
-> Ton compte Bitpanda hors bot vaut 3 241,73 € (ETF 4%, actions 74%, crypto 23%) : le bot en tient compte pour répartir ses achats, sans jamais le vendre.
+> Ton compte Bitpanda hors bot vaut 3 201,14 € (ETF 4%, actions 73%, crypto 23%) : le bot en tient compte pour répartir ses achats, sans jamais le vendre.
+
+> Nouvelle semaine 2026-W50 : 50,00 € crédités.
 
 ## Climat de marché
 
-VIX (peur sur les actions US) : **21,7**
+VIX (peur sur les actions US) : **23,3**
 
 Fear & Greed crypto : indisponible
 
@@ -28,7 +30,7 @@ Fear & Greed crypto : indisponible
 
 ## Remarques
 
-- Actions à 69% du portefeuille (plafond) : achats suspendus ; ETF à 10% (cible 70%) : rattrapage progressif
+- Actions à 68% du portefeuille (plafond) : achats suspendus ; ETF à 10% (cible 70%) : rattrapage progressif
 
 ## Portefeuille
 
@@ -36,8 +38,8 @@ Fear & Greed crypto : indisponible
 |---|---:|---:|---:|---:|---:|
 | Amundi Core Stoxx Europe 600 | 0.468709 | 325,10 € | 152,38 € | 321,05 € | +1,3% |
 | iShares Core S&P 500 | 0.115949 | 730,32 € | 84,68 € | 728,94 € | +0,2% |
-| iShares MSCI World Small Cap | 1.063375 | 9,36 € | 9,95 € | 9,40 € | -0,5% |
-| **Total** | | | **247,01 €** | | |
+| iShares MSCI World Small Cap | 2.126750 | 9,36 € | 19,90 € | 9,40 € | -0,5% |
+| **Total** | | | **256,96 €** | | |
 
 ## Signaux du jour
 
@@ -51,35 +53,35 @@ Fear & Greed crypto : indisponible
 | ETF | iShares Core MSCI EM IMI | 44,88 € | ↘ baissière | 51 | -2,5% | -10,5% |  |
 | ETF | iShares S&P 500 Information Technology | 40,93 € | ↘ baissière | 45 | -4,1% | -17,0% |  |
 | ETF | Xetra-Gold | 111,33 € | ↘ baissière | 51 | -5,5% | -8,9% |  |
-| Actions | Sanofi | 99,63 € | ↗ haussière | 76 | +27,3% | -1,2% | 1,8/5 · 21 analystes · objectif +9,0% |
-| Actions | Eli Lilly | 1 314,99 € | ↗ haussière | 64 | +24,2% | +0,0% | 1,6/5 · 29 analystes · objectif +4,1% |
-| Actions | Visa | 397,96 € | ↗ haussière | 67 | +23,1% | -0,2% | 1,5/5 · 38 analystes · objectif +5,9% |
-| Actions | Spotify | 582,22 € | ↗ haussière | 67 | +21,6% | -0,4% | 1,7/5 · 39 analystes · objectif +0,8% |
-| Actions | Palantir | 164,29 € | ↗ haussière | 56 | +19,2% | -12,1% | 1,7/5 · 31 analystes · objectif +25,4% |
-| Actions | L'Oréal | 463,90 € | ↗ haussière | 73 | +14,1% | +0,0% | 2,1/5 · 24 analystes · objectif -2,2% |
-| Actions | Apple | 319,38 € | ↗ haussière | 54 | +13,2% | -2,3% | 2,2/5 · 38 analystes · objectif +0,4% |
+| Actions | Sanofi | 99,63 € | ↗ haussière | 76 | +27,3% | -1,2% | 1,9/5 · 21 analystes · objectif +9,7% |
+| Actions | Visa | 400,64 € | ↗ haussière | 68 | +26,1% | +0,0% | 1,5/5 · 38 analystes · objectif +5,4% |
+| Actions | Eli Lilly | 1 320,09 € | ↗ haussière | 65 | +26,1% | +0,0% | 1,6/5 · 29 analystes · objectif +4,4% |
+| Actions | Spotify | 591,04 € | ↗ haussière | 70 | +24,5% | +0,0% | 1,7/5 · 39 analystes · objectif -0,3% |
+| Actions | Palantir | 164,08 € | ↗ haussière | 56 | +23,2% | -12,2% | 1,7/5 · 31 analystes · objectif +25,6% |
+| Actions | Apple | 322,93 € | ↗ haussière | 58 | +16,0% | -1,2% | 2,2/5 · 38 analystes · objectif -0,2% |
+| Actions | Meta Platforms | 601,21 € | ↗ haussière | 58 | +14,7% | -12,0% | 1,4/5 · 58 analystes · objectif +29,8% |
+| Actions | L'Oréal | 463,90 € | ↗ haussière | 73 | +14,1% | +0,0% | 2,1/5 · 24 analystes · objectif -2,3% |
 | Actions | Thales | 260,30 € | → neutre | 76 | +12,9% | +0,0% |  |
-| Actions | Johnson & Johnson | 247,74 € | ↗ haussière | 53 | +10,3% | -3,7% | 2,0/5 · 22 analystes · objectif +4,3% |
-| Actions | SAP | 191,06 € | ↗ haussière | 44 | +10,1% | -11,4% | 1,6/5 · 27 analystes · objectif +27,5% |
-| Actions | Novartis | 144,49 € | ↗ haussière | 60 | +10,0% | -1,5% | 2,8/5 · 22 analystes · objectif -2,6% |
-| Actions | Ferrari | 375,40 € | ↗ haussière | 57 | +9,4% | -1,9% | 1,8/5 · 18 analystes · objectif +7,1% |
-| Actions | Meta Platforms | 577,77 € | ↗ haussière | 52 | +8,4% | -15,4% | 1,4/5 · 58 analystes · objectif +34,9% |
-| Actions | Airbus | 200,85 € | ↗ haussière | 54 | +5,2% | -4,7% | 1,8/5 · 24 analystes · objectif +15,5% |
-| Actions | Amazon | 235,02 € | ↗ haussière | 51 | +5,2% | -3,5% | 1,3/5 · 60 analystes · objectif +28,2% |
-| Actions | Richemont | 191,97 € | ↗ haussière | 54 | +2,8% | -2,8% | 1,8/5 · 27 analystes · objectif +17,6% |
+| Actions | Johnson & Johnson | 247,57 € | ↗ haussière | 52 | +11,4% | -3,8% | 2,0/5 · 22 analystes · objectif +4,5% |
+| Actions | SAP | 191,06 € | ↗ haussière | 44 | +10,1% | -11,4% | 1,6/5 · 27 analystes · objectif +28,8% |
+| Actions | Novartis | 144,58 € | ↗ haussière | 60 | +10,1% | -1,5% | 2,8/5 · 22 analystes · objectif -3,0% |
+| Actions | Ferrari | 375,40 € | ↗ haussière | 57 | +9,4% | -1,9% | 1,8/5 · 18 analystes · objectif +6,0% |
+| Actions | Amazon | 235,88 € | ↗ haussière | 52 | +6,5% | -3,2% | 1,3/5 · 60 analystes · objectif +28,0% |
+| Actions | Airbus | 200,85 € | ↗ haussière | 54 | +5,2% | -4,7% | 1,8/5 · 24 analystes · objectif +17,1% |
+| Actions | Microsoft | 423,76 € | ↗ haussière | 36 | +2,7% | -14,4% | 1,3/5 · 54 analystes · objectif +38,7% |
+| Actions | Richemont | 189,30 € | ↗ haussière | 50 | +2,1% | -4,1% | 1,8/5 · 27 analystes · objectif +19,7% |
 | Actions | Novo Nordisk | 38,30 € | → neutre | 62 | +2,1% | -0,9% |  |
 | Actions | Safran | 310,00 € | ↘ baissière | 55 | +0,7% | -7,8% |  |
-| Actions | AMD | 416,58 € | ↗ haussière | 47 | +0,2% | -28,0% | 1,3/5 · 49 analystes · objectif +43,4% |
-| Actions | JPMorgan Chase | 293,50 € | ↗ haussière | 46 | -0,3% | -6,6% | 2,0/5 · 24 analystes · objectif +17,4% |
-| Actions | Microsoft | 415,53 € | ↗ haussière | 31 | -1,0% | -16,0% | 1,3/5 · 54 analystes · objectif +41,4% |
-| Actions | Broadcom | 292,88 € | ↘ baissière | 48 | -5,1% | -12,6% |  |
-| Actions | TSMC | 330,96 € | ↘ baissière | 46 | -7,8% | -23,3% |  |
-| Actions | Alphabet | 263,53 € | ↘ baissière | 49 | -8,0% | -16,9% |  |
+| Actions | JPMorgan Chase | 290,88 € | ↗ haussière | 44 | +0,6% | -7,4% | 2,0/5 · 24 analystes · objectif +18,5% |
+| Actions | AMD | 396,14 € | ↗ haussière | 44 | -1,9% | -31,6% | 1,4/5 · 49 analystes · objectif +50,9% |
+| Actions | Broadcom | 286,67 € | ↘ baissière | 46 | -5,1% | -14,4% |  |
+| Actions | Alphabet | 265,90 € | ↘ baissière | 50 | -6,1% | -16,1% |  |
 | Actions | LVMH | 396,65 € | ↘ baissière | 53 | -9,4% | -3,9% |  |
+| Actions | TSMC | 314,93 € | ↘ baissière | 42 | -10,2% | -27,0% |  |
 | Actions | Schneider Electric | 231,30 € | ↘ baissière | 47 | -11,3% | -23,7% |  |
 | Actions | Hermès | 1 301,00 € | ↘ baissière | 51 | -12,3% | -8,0% |  |
 | Actions | ASML | 1 235,00 € | ↘ baissière | 45 | -13,7% | -25,3% |  |
-| Actions | NVIDIA | 128,18 € | ↘ baissière | 36 | -30,2% | -39,8% |  |
+| Actions | NVIDIA | 120,93 € | ↘ baissière | 33 | -31,9% | -43,2% |  |
 
 ---
 _Journal généré automatiquement. Ceci n'est pas un conseil en investissement._

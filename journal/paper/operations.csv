@@ -28,3 +28,4 @@ date;mode;sens;cle;nom;isin_ou_symbole;quantite;prix_eur;montant_eur;frais_eur;i
 2026-12-04;paper;ACHAT;WORLD_SMALL;iShares MSCI World Small Cap;IE00BF4RFH31;1.06337497;9.3570;10.00;0.05;paper;momentum +3,9%, tendance haussière
 2026-12-08;paper;ACHAT;WORLD_SMALL;iShares MSCI World Small Cap;IE00BF4RFH31;1.06337497;9.3570;10.00;0.05;paper;momentum +3,9%, tendance haussière
 2026-12-09;paper;ACHAT;EUROPE600;Amundi Core Stoxx Europe 600;LU0908500753;0.03070988;324.0000;10.00;0.05;paper;momentum +2,7%, tendance haussière
+2026-12-10;paper;ACHAT;EUROPE600;Amundi Core Stoxx Europe 600;LU0908500753;0.03073834;323.7000;10.00;0.05;paper;momentum +2,3%, tendance haussière

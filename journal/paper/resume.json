@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "mode": "paper",
   "erreur": null,
-  "valeur_eur": 297.74,
-  "investi_eur": 305.0,
-  "plus_moins_value_eur": -7.26,
-  "reserve_eur": 136.59,
-  "depense_semaine_eur": 10.0,
+  "valeur_eur": 309.87,
+  "investi_eur": 315.0,
+  "plus_moins_value_eur": -5.13,
+  "reserve_eur": 126.59,
+  "depense_semaine_eur": 20.0,
   "budget_hebdo_eur": 50.0,
-  "vix": 24.09000015258789,
-  "compte_hors_bot": "Ton compte Bitpanda hors bot vaut 3 167,81 € (ETF 4%, actions 73%, crypto 23%) : le bot en tient compte pour répartir ses achats, sans jamais le vendre.",
+  "vix": 24.610000610351562,
+  "compte_hors_bot": "Ton compte Bitpanda hors bot vaut 3 159,14 € (ETF 4%, actions 74%, crypto 23%) : le bot en tient compte pour répartir ses achats, sans jamais le vendre.",
   "coefficients": {
     "actions": {
       "valeur": 1.0,
@@ -27,25 +27,25 @@
   "ordres_du_jour": [
     {
       "sens": "BUY",
-      "actif": "iShares MSCI World Small Cap",
+      "actif": "Amundi Core Stoxx Europe 600",
       "montant_eur": 10.0,
-      "raison": "momentum -0,9%, tendance haussière"
+      "raison": "momentum -0,1%, tendance haussière"
     }
   ],
   "positions": [
     {
       "actif": "Amundi Core Stoxx Europe 600",
-      "valeur_eur": 186.61,
-      "cout_eur": 190.48
+      "valeur_eur": 198.07,
+      "cout_eur": 200.48
     },
     {
       "actif": "iShares Core S&P 500",
-      "valeur_eur": 81.93,
+      "valeur_eur": 82.48,
       "cout_eur": 84.52
     },
     {
       "actif": "iShares MSCI World Small Cap",
-      "valeur_eur": 29.2,
+      "valeur_eur": 29.32,
       "cout_eur": 30.0
     }
   ],
@@ -54,64 +54,64 @@
       "actif": "iShares Core MSCI World",
       "poche": "etf",
       "tendance": "haussière",
-      "rsi": 42,
-      "momentum": -0.0165,
+      "rsi": 44,
+      "momentum": -0.0071,
       "analystes": null
     },
     {
       "actif": "iShares Core S&P 500",
       "poche": "etf",
       "tendance": "haussière",
-      "rsi": 42,
-      "momentum": -0.0161,
+      "rsi": 44,
+      "momentum": -0.0081,
       "analystes": null
     },
     {
       "actif": "iShares Nasdaq 100",
       "poche": "etf",
       "tendance": "baissière",
-      "rsi": 46,
-      "momentum": -0.053,
+      "rsi": 48,
+      "momentum": -0.041,
       "analystes": null
     },
     {
       "actif": "Amundi Core Stoxx Europe 600",
       "poche": "etf",
       "tendance": "haussière",
-      "rsi": 42,
-      "momentum": -0.0128,
+      "rsi": 46,
+      "momentum": -0.0005,
       "analystes": null
     },
     {
       "actif": "iShares Core MSCI EM IMI",
       "poche": "etf",
       "tendance": "baissière",
-      "rsi": 43,
-      "momentum": -0.0956,
+      "rsi": 47,
+      "momentum": -0.0741,
       "analystes": null
     },
     {
       "actif": "iShares MSCI World Small Cap",
       "poche": "etf",
       "tendance": "haussière",
-      "rsi": 46,
-      "momentum": -0.0088,
+      "rsi": 48,
+      "momentum": -0.0028,
       "analystes": null
     },
     {
       "actif": "iShares S&P 500 Information Technology",
       "poche": "etf",
       "tendance": "baissière",
-      "rsi": 41,
-      "momentum": -0.1011,
+      "rsi": 43,
+      "momentum": -0.0836,
       "analystes": null
     },
     {
       "actif": "Xetra-Gold",
       "poche": "etf",
       "tendance": "baissière",
-      "rsi": 50,
-      "momentum": -0.0564,
+      "rsi": 47,
+      "momentum": -0.0616,
       "analystes": null
     },
     {
@@ -131,7 +131,7 @@
       "analystes": {
         "recommendation": 1.34483,
         "analysts": 54,
-        "upside": 0.4865991732642052,
+        "upside": 0.5030193236714977,
         "label": "strong_buy"
       }
     },
@@ -152,7 +152,7 @@
       "analystes": {
         "recommendation": 1.39683,
         "analysts": 59,
-        "upside": 0.27881375732014435,
+        "upside": 0.28157468223560156,
         "label": "strong_buy"
       }
     },
@@ -189,7 +189,7 @@
       "analystes": {
         "recommendation": 1.72222,
         "analysts": 31,
-        "upside": 0.2681807948149413,
+        "upside": 0.2534295347269049,
         "label": "buy"
       }
     },
@@ -197,8 +197,8 @@
       "actif": "ASML",
       "poche": "actions",
       "tendance": "baissière",
-      "rsi": 42,
-      "momentum": -0.1749,
+      "rsi": 45,
+      "momentum": -0.1624,
       "analystes": null
     },
     {
@@ -210,7 +210,7 @@
       "analystes": {
         "recommendation": 2.15909,
         "analysts": 38,
-        "upside": 0.053092013106081026,
+        "upside": 0.06912878417968749,
         "label": "buy"
       }
     },
@@ -223,7 +223,7 @@
       "analystes": {
         "recommendation": 1.31746,
         "analysts": 61,
-        "upside": 0.29186512950094756,
+        "upside": 0.30427552118627177,
         "label": "strong_buy"
       }
     },
@@ -231,12 +231,12 @@
       "actif": "SAP",
       "poche": "actions",
       "tendance": "haussière",
-      "rsi": 39,
-      "momentum": 0.08,
+      "rsi": 38,
+      "momentum": 0.0735,
       "analystes": {
         "recommendation": 1.55172,
         "analysts": 27,
-        "upside": 0.32279378592343577,
+        "upside": 0.3288464429676434,
         "label": "buy"
       }
     },
@@ -247,9 +247,9 @@
       "rsi": 57,
       "momentum": 0.2143,
       "analystes": {
-        "recommendation": 1.67442,
-        "analysts": 40,
-        "upside": 0.030583251295127623,
+        "recommendation": 1.72093,
+        "analysts": 39,
+        "upside": 0.04759847916190707,
         "label": "buy"
       }
     },
@@ -257,54 +257,49 @@
       "actif": "LVMH",
       "poche": "actions",
       "tendance": "baissière",
-      "rsi": 39,
-      "momentum": -0.1079,
+      "rsi": 41,
+      "momentum": -0.1105,
       "analystes": null
     },
     {
       "actif": "Hermès",
       "poche": "actions",
       "tendance": "baissière",
-      "rsi": 38,
-      "momentum": -0.1446,
+      "rsi": 35,
+      "momentum": -0.1638,
       "analystes": null
     },
     {
       "actif": "L'Oréal",
       "poche": "actions",
       "tendance": "haussière",
-      "rsi": 66,
-      "momentum": 0.1571,
+      "rsi": 67,
+      "momentum": 0.1539,
       "analystes": {
-        "recommendation": 2.125,
+        "recommendation": 2.04167,
         "analysts": 24,
-        "upside": -0.0077393952483801876,
+        "upside": -0.003758733600780606,
         "label": "buy"
       }
     },
     {
       "actif": "Richemont",
       "poche": "actions",
-      "tendance": "haussière",
-      "rsi": 43,
-      "momentum": -0.0205,
-      "analystes": {
-        "recommendation": 1.77778,
-        "analysts": 27,
-        "upside": 0.23267746850278348,
-        "label": "buy"
-      }
+      "tendance": "baissière",
+      "rsi": 40,
+      "momentum": -0.0355,
+      "analystes": null
     },
     {
       "actif": "Ferrari",
       "poche": "actions",
       "tendance": "haussière",
-      "rsi": 48,
-      "momentum": 0.0738,
+      "rsi": 49,
+      "momentum": 0.0763,
       "analystes": {
         "recommendation": 1.83333,
         "analysts": 18,
-        "upside": 0.09379390724874215,
+        "upside": 0.08523365267845096,
         "label": "buy"
       }
     },
@@ -317,28 +312,28 @@
       "analystes": {
         "recommendation": 1.625,
         "analysts": 30,
-        "upside": 0.10726687937800272,
+        "upside": 0.13413609107370794,
         "label": "buy"
       }
     },
     {
       "actif": "Novo Nordisk",
       "poche": "actions",
-      "tendance": "baissière",
-      "rsi": 48,
-      "momentum": -0.0371,
+      "tendance": "neutre",
+      "rsi": 51,
+      "momentum": -0.0036,
       "analystes": null
     },
     {
       "actif": "Sanofi",
       "poche": "actions",
       "tendance": "haussière",
-      "rsi": 70,
-      "momentum": 0.2706,
+      "rsi": 68,
+      "momentum": 0.2559,
       "analystes": {
         "recommendation": 1.95455,
         "analysts": 21,
-        "upside": 0.11099919395465996,
+        "upside": 0.11696383711507297,
         "label": "buy"
       }
     },
@@ -346,12 +341,12 @@
       "actif": "Novartis",
       "poche": "actions",
       "tendance": "haussière",
-      "rsi": 47,
-      "momentum": 0.0589,
+      "rsi": 44,
+      "momentum": 0.0651,
       "analystes": {
-        "recommendation": 2.82609,
+        "recommendation": 2.73913,
         "analysts": 22,
-        "upside": 0.023962704855260863,
+        "upside": 0.02815310821181871,
         "label": "hold"
       }
     },
@@ -362,9 +357,9 @@
       "rsi": 46,
       "momentum": 0.0628,
       "analystes": {
-        "recommendation": 2.0,
+        "recommendation": 1.95652,
         "analysts": 22,
-        "upside": 0.09925953610233496,
+        "upside": 0.11909883834630586,
         "label": "buy"
       }
     },
@@ -372,20 +367,20 @@
       "actif": "Schneider Electric",
       "poche": "actions",
       "tendance": "baissière",
-      "rsi": 40,
-      "momentum": -0.1872,
+      "rsi": 45,
+      "momentum": -0.1558,
       "analystes": null
     },
     {
       "actif": "Airbus",
       "poche": "actions",
       "tendance": "haussière",
-      "rsi": 50,
-      "momentum": 0.0097,
+      "rsi": 53,
+      "momentum": 0.0167,
       "analystes": {
         "recommendation": 1.79167,
         "analysts": 24,
-        "upside": 0.17566134894991925,
+        "upside": 0.1652507246376813,
         "label": "buy"
       }
     },
@@ -393,16 +388,16 @@
       "actif": "Safran",
       "poche": "actions",
       "tendance": "neutre",
-      "rsi": 54,
-      "momentum": -0.0306,
+      "rsi": 57,
+      "momentum": -0.0095,
       "analystes": null
     },
     {
       "actif": "Thales",
       "poche": "actions",
       "tendance": "neutre",
-      "rsi": 76,
-      "momentum": 0.1792,
+      "rsi": 75,
+      "momentum": 0.1588,
       "analystes": null
     },
     {
@@ -414,7 +409,7 @@
       "analystes": {
         "recommendation": 1.47619,
         "analysts": 38,
-        "upside": 0.06904387786045851,
+        "upside": 0.09885488898479822,
         "label": "strong_buy"
       }
     },

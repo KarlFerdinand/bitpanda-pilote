@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "mode": "paper",
   "erreur": null,
-  "valeur_eur": 379.8,
-  "investi_eur": 375.0,
-  "plus_moins_value_eur": 4.8,
-  "reserve_eur": 116.59,
-  "depense_semaine_eur": 40.0,
+  "valeur_eur": 389.75,
+  "investi_eur": 385.0,
+  "plus_moins_value_eur": 4.75,
+  "reserve_eur": 106.59,
+  "depense_semaine_eur": 50.0,
   "budget_hebdo_eur": 50.0,
   "vix": 14.819999694824219,
-  "compte_hors_bot": "Ton compte Bitpanda hors bot vaut 4 784,73 € (ETF 1%, actions 83%, crypto 16%) : le bot en tient compte pour répartir ses achats, sans jamais le vendre.",
+  "compte_hors_bot": "Ton compte Bitpanda hors bot vaut 4 803,62 € (ETF 1%, actions 83%, crypto 17%) : le bot en tient compte pour répartir ses achats, sans jamais le vendre.",
   "coefficients": {
     "actions": {
       "valeur": 1.0,
@@ -40,8 +40,8 @@
     },
     {
       "actif": "iShares Core S&P 500",
-      "valeur_eur": 146.23,
-      "cout_eur": 144.52
+      "valeur_eur": 156.18,
+      "cout_eur": 154.52
     },
     {
       "actif": "iShares MSCI World Small Cap",
@@ -119,7 +119,7 @@
       "poche": "actions",
       "tendance": "baissière",
       "rsi": 49,
-      "momentum": -0.2048,
+      "momentum": -0.2023,
       "analystes": null
     },
     {
@@ -127,7 +127,7 @@
       "poche": "actions",
       "tendance": "haussière",
       "rsi": 53,
-      "momentum": 0.0843,
+      "momentum": 0.0877,
       "analystes": {
         "recommendation": 1.34483,
         "analysts": 54,
@@ -140,7 +140,7 @@
       "poche": "actions",
       "tendance": "baissière",
       "rsi": 59,
-      "momentum": -0.034,
+      "momentum": -0.031,
       "analystes": null
     },
     {
@@ -148,7 +148,7 @@
       "poche": "actions",
       "tendance": "haussière",
       "rsi": 71,
-      "momentum": 0.2464,
+      "momentum": 0.2502,
       "analystes": {
         "recommendation": 1.39683,
         "analysts": 59,
@@ -160,16 +160,16 @@
       "actif": "Broadcom",
       "poche": "actions",
       "tendance": "neutre",
-      "rsi": 67,
-      "momentum": 0.2381,
+      "rsi": 68,
+      "momentum": 0.242,
       "analystes": null
     },
     {
       "actif": "TSMC",
       "poche": "actions",
       "tendance": "baissière",
-      "rsi": 49,
-      "momentum": -0.0996,
+      "rsi": 50,
+      "momentum": -0.0968,
       "analystes": null
     },
     {
@@ -177,7 +177,7 @@
       "poche": "actions",
       "tendance": "haussière",
       "rsi": 53,
-      "momentum": -0.0083,
+      "momentum": -0.0052,
       "analystes": {
         "recommendation": 1.35185,
         "analysts": 49,
@@ -189,8 +189,8 @@
       "actif": "Palantir",
       "poche": "actions",
       "tendance": "haussière",
-      "rsi": 70,
-      "momentum": 0.4791,
+      "rsi": 71,
+      "momentum": 0.4837,
       "analystes": {
         "recommendation": 1.73684,
         "analysts": 33,
@@ -210,8 +210,8 @@
       "actif": "Apple",
       "poche": "actions",
       "tendance": "haussière",
-      "rsi": 58,
-      "momentum": 0.1222,
+      "rsi": 59,
+      "momentum": 0.1257,
       "analystes": {
         "recommendation": 2.15909,
         "analysts": 38,
@@ -224,7 +224,7 @@
       "poche": "actions",
       "tendance": "haussière",
       "rsi": 67,
-      "momentum": 0.1748,
+      "momentum": 0.1784,
       "analystes": {
         "recommendation": 1.31746,
         "analysts": 61,
@@ -249,12 +249,12 @@
       "actif": "Spotify",
       "poche": "actions",
       "tendance": "haussière",
-      "rsi": 57,
-      "momentum": 0.2614,
+      "rsi": 58,
+      "momentum": 0.2654,
       "analystes": {
         "recommendation": 1.72093,
         "analysts": 39,
-        "upside": 0.0334465894465894,
+        "upside": 0.034221685971685956,
         "label": "buy"
       }
     },
@@ -312,8 +312,8 @@
       "actif": "Eli Lilly",
       "poche": "actions",
       "tendance": "haussière",
-      "rsi": 52,
-      "momentum": 0.1262,
+      "rsi": 53,
+      "momentum": 0.1297,
       "analystes": {
         "recommendation": 1.625,
         "analysts": 30,
@@ -351,7 +351,7 @@
       "analystes": {
         "recommendation": 2.73913,
         "analysts": 22,
-        "upside": 0.005505276843071449,
+        "upside": 0.0036404099112878896,
         "label": "hold"
       }
     },
@@ -359,8 +359,8 @@
       "actif": "Johnson & Johnson",
       "poche": "actions",
       "tendance": "haussière",
-      "rsi": 49,
-      "momentum": 0.0164,
+      "rsi": 50,
+      "momentum": 0.0195,
       "analystes": {
         "recommendation": 1.95652,
         "analysts": 22,
@@ -415,7 +415,7 @@
       "poche": "actions",
       "tendance": "haussière",
       "rsi": 71,
-      "momentum": 0.2689,
+      "momentum": 0.2729,
       "analystes": {
         "recommendation": 1.47619,
         "analysts": 38,
@@ -427,8 +427,8 @@
       "actif": "JPMorgan Chase",
       "poche": "actions",
       "tendance": "haussière",
-      "rsi": 53,
-      "momentum": -0.0053,
+      "rsi": 54,
+      "momentum": -0.0022,
       "analystes": {
         "recommendation": 2.0,
         "analysts": 24,

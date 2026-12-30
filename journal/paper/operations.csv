@@ -41,3 +41,4 @@ date;mode;sens;cle;nom;isin_ou_symbole;quantite;prix_eur;montant_eur;frais_eur;i
 2026-12-24;paper;ACHAT;SP500;iShares Core S&P 500;IE00B5BMR087;0.01339706;742.7000;10.00;0.05;paper;momentum +5,1%, tendance haussière
 2026-12-25;paper;ACHAT;SP500;iShares Core S&P 500;IE00B5BMR087;0.01339706;742.7000;10.00;0.05;paper;momentum +5,1%, tendance haussière
 2026-12-29;paper;ACHAT;SP500;iShares Core S&P 500;IE00B5BMR087;0.01327304;749.6400;10.00;0.05;paper;momentum +5,1%, tendance haussière
+2026-12-31;paper;ACHAT;SP500;iShares Core S&P 500;IE00B5BMR087;0.01324336;751.3200;10.00;0.05;paper;momentum +5,9%, tendance haussière
